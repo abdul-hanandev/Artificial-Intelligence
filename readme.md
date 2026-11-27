@@ -71,7 +71,7 @@ Python 3
 ## Repository Structure
 
 ```text
-Artificial-Intellingence/
+Artificial-Intelligence/
 ├── Lab1.py
 ├── Lab2.py
 ├── Insertion_sort.py
