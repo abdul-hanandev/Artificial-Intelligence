@@ -1,6 +1,6 @@
 # Artificial Intelligence Labs
 
-This repository contains Python programs completed during Artificial Intelligence lab work.
+This repository contains introductory Python programs completed during Artificial Intelligence coursework. It is a learning and practice collection, not an AI product or trained-model implementation.
 
 ## Lab 1
 
@@ -75,7 +75,7 @@ Artificial-Intelligence/
 ├── Lab1.py
 ├── Lab2.py
 ├── Insertion_sort.py
-└── README.md
+└── readme.md
 ```
 
 ## How to Run
@@ -102,4 +102,4 @@ python Insertion_sort.py
 
 ## Author
 
-Abdul Hanan
+[Abdul Hanan](https://github.com/abdul-hanandev) — Software Engineer and Co-Founder & CEO of [Hantalyze](https://hantalyze.com).
